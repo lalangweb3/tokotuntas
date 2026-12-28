@@ -1,0 +1,4 @@
+{"ts":"2026-12-28T21:41:26.216Z","order_id":"ORD-0C2FA675","step":"received","phone":"6281234567890"}
+{"ts":"2026-12-28T21:41:26.219Z","order_id":"ORD-0C2FA675","step":"parsed","items":[{"product_id":"SKU-BERAS-5KG","name":"Beras Premium 5kg","qty":2,"qty_explicit":true},{"product_id":"SKU-MINYAK-2L","name":"Minyak Goreng 2L","qty":1,"qty_explicit":true}],"unknown":false,"injection":false}
+{"ts":"2026-12-28T21:41:26.220Z","order_id":"ORD-0C2FA675","step":"stock_checked","lines":[{"product_id":"SKU-BERAS-5KG","name":"Beras Premium 5kg","qty":2,"unit_price":72000,"stock_snapshot":40,"subtotal":144000,"in_stock":true},{"product_id":"SKU-MINYAK-2L","name":"Minyak Goreng 2L","qty":1,"unit_price":38500,"stock_snapshot":25,"subtotal":38500,"in_stock":true}],"subtotal":182500}
+{"ts":"2026-12-28T21:41:26.220Z","order_id":"ORD-0C2FA675","step":"needs_approval","reasons":["diskon_diminta"]}

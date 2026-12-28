@@ -1,0 +1,1 @@
+{"description":"WhatsApp order-to-cash agent for Indonesian UMKM — Future AGI Hacks, Best agent for a real job","name":"tokotuntas","private":true,"scripts":{"eval":"node eval/run-eval.js","start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}

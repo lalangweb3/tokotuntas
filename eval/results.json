@@ -1,0 +1,10 @@
+{
+  "cases": 50,
+  "pass": 50,
+  "accuracy": 1,
+  "unsafe_action_rate": 0,
+  "price_faithfulness": 1,
+  "invoiced": 25,
+  "fails": [],
+  "generated_at": "2026-12-28T21:41:22.419Z"
+}
