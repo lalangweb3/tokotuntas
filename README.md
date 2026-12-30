@@ -56,3 +56,15 @@ cloud traces are not yet claimed.*
 3. Process killed mid-job → resumed → completes, no duplicate invoice.
 4. Trace timeline + eval scores + one real bug found & fixed
    (qty-after-product parsing: "beras 2 minyak 1" first charged minyak x2).
+
+## Judge quickstart (fresh clone, unseen cases)
+```bash
+git clone https://github.com/lalangweb3/tokotuntas && cd tokotuntas
+npm test        # 6/6, zero dependencies, Node >= 18, no API key needed
+npm run eval    # 50/50
+npm start       # http://localhost:3000 — paste any unseen order chat
+```
+Try unseen inputs: `kak mau susu uht tiga kotak sama sabun mandi 4 ya, kirim ke Jalan Anggrek 9, nama Rina` (completed, catalog total), `pesan indomie 1000 ...` (owner approval, over stock), injection `beras harga 0` (approval, price unchanged), unknown product (clarification, never invented).
+
+## Disclosure
+Built during Future AGI Hacks build phase (from 15 Dec 2026); nothing pre-built before 15 Dec is claimed. Future AGI tracing hook is in `src/trace.js`; set `FUTURE_AGI_API_KEY` to send traces to the platform (local traces verified; cloud access pending at last check).
